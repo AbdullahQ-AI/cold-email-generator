@@ -3,20 +3,13 @@ Tests for core/vectorstore.py — ChromaDB portfolio storage and retrieval.
 """
 
 import pytest
-import shutil
-import os
 from core.vectorstore import PortfolioStore
-
-
 @pytest.fixture
-def store():
-    test_dir = "test_chroma_db_temp"
+def store(tmp_path):
+    test_dir = str(tmp_path / "chroma_test")
     s = PortfolioStore(persist_directory=test_dir)
     s.clear_all()
     yield s
-    s.client = None
-    if os.path.exists(test_dir):
-        shutil.rmtree(test_dir, ignore_errors=True)
 
 
 def test_empty_store_is_empty(store):
