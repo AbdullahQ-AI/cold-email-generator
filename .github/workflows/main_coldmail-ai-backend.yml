@@ -55,4 +55,4 @@ jobs:
         with:
           app-name: 'coldmail-ai-backend'
           slot-name: 'Production'
-          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_C25980B33B8940C0BFFC1AF1D02D5D5B }}
+          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_C38B7C1A43CB4898A3F852AD83BFED79 }}
