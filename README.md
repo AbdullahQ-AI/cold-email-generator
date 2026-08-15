@@ -1,6 +1,6 @@
 # 📧 ColdMail AI
 
-**AI-powered cold email generator** — job description se personalized, honest, and portfolio-grounded cold emails automatically generate karta hai using an agentic AI pipeline.
+**AI-powered cold email generator** that turns any job description into a personalized, honest, and portfolio-grounded cold email — powered by an agentic AI pipeline.
 
 ![React](https://img.shields.io/badge/React-Vite-61DAFB?logo=react&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white)
@@ -17,22 +17,33 @@
 > 🚧 **Coming soon** — deployment in progress. Link will be added here once live.
 
 - Frontend: `<placeholder — Vercel link>`
-- Backend API: `<placeholder — Render link>`
+- Backend API: `<placeholder — Azure link>`
+
+---
+
+## 📸 Screenshot
+
+> _Demo screenshot coming soon._
+
+<!--
+Once you have a screenshot ready, replace the line above with:
+![ColdMail AI demo](./frontend/src/assets/demo-screenshot.png)
+-->
 
 ---
 
 ## ✨ Features
 
-- 🤖 **Full AI Pipeline** — JD input (text, URL, or image) → JD analysis → portfolio matching → optional company research → email writing → quality review, orchestrated with LangGraph
+- 🤖 **Full AI Pipeline** — job description input (text, URL, or image) → JD analysis → portfolio matching → optional company research → email writing → quality review, all orchestrated with LangGraph
 - 🛡️ **Safety Guardrails**
-  - No fabricated experience — if portfolio doesn't match, generates an honest generic email instead of faking domain expertise
-  - Company research hallucination prevention — only verified facts used, no invented stats
-  - Portfolio-link grounding — tech claims only from verified stack, never copied from JD requirements
+  - No fabricated experience — if the portfolio doesn't match, the system generates an honest, generic email instead of faking domain expertise
+  - Company research hallucination prevention — only verified facts are used, no invented statistics
+  - Portfolio-link grounding — technical claims are drawn only from the verified tech stack, never copied from job requirements
   - Relevance threshold filtering for irrelevant job descriptions
 - 🔒 **Session-based Portfolio Isolation** — each browser session gets its own isolated ChromaDB collection
 - ⏱️ **Rate Limiting** — session-based (not IP-based), 5/minute + 20/day, with graceful error handling
-- 📱 **Responsive UI** — mobile-friendly with hamburger menu, premium Tailwind design
-- ✅ **Fully Tested** — automated backend (pytest) + frontend (Vitest) test suites
+- 📱 **Responsive UI** — mobile-friendly with a hamburger menu and a premium Tailwind design
+- ✅ **Fully Tested** — automated backend (pytest) and frontend (Vitest) test suites
 - 🧪 **Extensively QA'd** — manually tested across diverse job descriptions and edge cases
 
 ---
@@ -43,7 +54,7 @@
 
 **Frontend:** React (Vite) · Tailwind CSS · Vitest
 
-**DevOps:** GitHub Actions (CI/CD) · Render (backend hosting) · Vercel (frontend hosting)
+**DevOps:** GitHub Actions (CI/CD) · Microsoft Azure (backend hosting) · Vercel (frontend hosting)
 
 ---
 
@@ -83,6 +94,8 @@ Run the backend:
 uvicorn main:app --reload
 ```
 
+The API will be available at `http://localhost:8000`.
+
 ### 3. Frontend setup
 
 ```bash
@@ -101,6 +114,8 @@ Run the frontend:
 ```bash
 npm run dev
 ```
+
+The app will be available at `http://localhost:5173`.
 
 ---
 
