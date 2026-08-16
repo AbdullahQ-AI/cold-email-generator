@@ -14,21 +14,16 @@
 
 ## 🔗 Live Demo
 
-> 🚧 **Coming soon** — deployment in progress. Link will be added here once live.
+- **Frontend:** [coldmailai-app.vercel.app](https://coldmailai-app.vercel.app)
+- **Backend API:** [coldmail-ai-backend-h3efcvg5fua8cpa5.centralindia-01.azurewebsites.net](https://coldmail-ai-backend-h3efcvg5fua8cpa5.centralindia-01.azurewebsites.net/docs)
 
-- Frontend: `<placeholder — Vercel link>`
-- Backend API: `<placeholder — Azure link>`
+> ⚠️ The backend runs on Azure's free tier, which spins down after periods of inactivity. The first request after idle time may take 30–60 seconds to respond while the server wakes up.
 
 ---
 
 ## 📸 Screenshot
 
-> _Demo screenshot coming soon._
-
-<!--
-Once you have a screenshot ready, replace the line above with:
-![ColdMail AI demo](./frontend/src/assets/demo-screenshot.png)
--->
+![ColdMail AI demo](./docs/demo-screenshot.png)
 
 ---
 
@@ -106,7 +101,7 @@ npm install
 Create a `.env` file in `frontend/` (see `.env.example`):
 
 ```
-VITE_API_URL=http://localhost:8000
+VITE_API_BASE=http://localhost:8000/api
 ```
 
 Run the frontend:
@@ -152,6 +147,7 @@ cold-email-generator/
 │   │   ├── components/ # UI components + tests
 │   │   ├── api.js
 │   │   └── App.jsx
+├── docs/                # screenshots and documentation assets
 └── .github/workflows/  # CI/CD pipeline
 ```
 
